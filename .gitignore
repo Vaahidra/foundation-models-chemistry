@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+.env
+.env.*
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Notebooks and outputs
+.ipynb_checkpoints/
+outputs/
+*.png
+!docs/**/*.png
+
+# Model weights / caches
+.cache/
+*.pt
+*.safetensors
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
